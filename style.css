@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+
+:root {
+    --cream: #F7F1DF;
+    --cream-light: #FFFDF6;
+    --blue: #536F7B;
+    --blue-dark: #3F5863;
+    --blue-light: #8FA5AA;
+    --terracotta: #C96545;
+    --terracotta-dark: #A94F35;
+    --brown: #342C28;
+    --beige: #E8DCC4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+}
+
+h1, h2, h3, h4, h5, .card-title {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 1px;
+}
+
+.handwritten {
+    font-family: 'Caveat', cursive;
+    color: var(--terracotta);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* LOGIN/SIGNUP */
+.carousel,
+.carousel-inner {
+    height: 100vh;
+}
+
+.carousel-item {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.style-slide-1 {
+    background-image: url('kwini1.jpe');
+}
+
+.style-slide-2 {
+    background-image: url('kwini2.jpe');
+}
+
+.style-slide-3 {
+    background-image: url('kwini3.jpe');
+}
+
+.carousel-overlay {
+    background: linear-gradient(
+        rgba(52, 44, 40, 0.35),
+        rgba(52, 44, 40, 0.75)
+    );
+}
+
+.form-container {
+    max-width: 450px;
+    width: 100%;
+}
+
+.brand-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    color: var(--brown);
+}
+
+.brand-title span {
+    color: var(--terracotta);
+}
+
+/* NAV PILLS */
+.nav-pills .nav-link {
+    color: var(--brown);
+    font-weight: 600;
+    border-radius: 0;
+    padding: 10px 25px;
+    background-color: transparent;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-pills .nav-link:hover {
+    color: var(--terracotta);
+}
+
+.nav-pills .nav-link.active {
+    background-color: transparent;
+    color: var(--terracotta);
+    border-bottom: 2px solid var(--terracotta);
+}
+
+/* FORM */
+.form-control,
+.form-select {
+    border: 1.5px solid var(--beige);
+    padding: 12px;
+    border-radius: 4px;
+    background-color: var(--cream-light);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--terracotta);
+    box-shadow: 0 0 0 0.2rem rgba(201, 101, 69, 0.15);
+}
+
+/* BUTTONS */
+.btn-brand {
+    background-color: var(--blue) !important;
+    color: white !important;
+    border: 2px solid var(--blue) !important;
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-brand:hover {
+    background-color: var(--blue-dark) !important;
+    border-color: var(--blue-dark) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+/* NAVBAR */
+.custom-navbar {
+    background-color: var(--blue);
+}
+.navbar-brand {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+}
+
+/* PROMO */
+.promo-alert {
+    background-color: var(--beige);
+    color: var(--brown);
+    border: none;
+}
+
+/* HERO */
+.hero-section {
+    min-height: 70vh;
+    background: linear-gradient(rgba(71, 80, 96, 0.55), rgba(161, 154, 132, 0.525)), url('header.png') no-repeat center center;
+    background-size: cover;
+}
+
+.hero-section h1 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    letter-spacing: 2px;
+}
+
+.hero-section .handwritten {
+    color: #F4D6B8;
+}
+
+/* MAIN */
+main {
+    background-color: var(--cream);
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background-color: var(--cream-light);
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(52, 44, 40, 0.12);
+}
+
+.product-img {
+    height: 320px;
+    width: 100%;
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.04);
+}
+
+.product-category {
+    color: var(--blue);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.product-price {
+    color: var(--terracotta);
+}
+
+/* MODAL */
+.modal-content {
+    background-color: var(--cream-light);
+}
+
+.modal-header {
+    background-color: var(--blue);
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--blue-dark);
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 60vh;
+    }
+    .product-img {
+        height: 280px;
+    }
+}
